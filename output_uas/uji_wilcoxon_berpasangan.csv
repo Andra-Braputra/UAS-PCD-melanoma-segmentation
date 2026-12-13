@@ -1,0 +1,4 @@
+Perbandingan,"Selisih rata-rata (kiri - kanan, %)",Statistik Wilcoxon,p-value,Signifikan (p < 0.05)
+A - Grayscale vs B - L*a*b* + PCA,-7.502419607979911,1773.0,5.385083450714257e-05,True
+A - Grayscale vs C - L*a*b* + PCA + Wiener 3x3,-1.2099947248186385,2759.5,0.2402685794604853,False
+B - L*a*b* + PCA vs C - L*a*b* + PCA + Wiener 3x3,6.292424883161273,2090.0,0.002742347161824886,True

@@ -1,0 +1,4 @@
+Skenario,Jumlah citra,Rata-rata error (%),Simpangan baku (%)
+A - Grayscale,112,17.71242959158761,18.632053241632914
+B - L*a*b* + PCA,112,25.21484919956752,22.831041079636844
+C - L*a*b* + PCA + Wiener 3x3,112,18.92242431640625,17.310098880591795

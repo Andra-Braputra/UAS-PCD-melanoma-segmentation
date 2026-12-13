@@ -1,0 +1,22 @@
+Jumlah total citra uji: 112
+Rata-rata SSIM Sebelum Wiener: 0.4150
+Rata-rata SSIM Setelah Wiener 3x3: 0.7288 (delta +0.3138)
+
+Perbandingan segmentation error rate (simpangan baku sampel):
+| Skenario | Jumlah citra | Rata-rata error (%) | Simpangan baku (%) |
+|---|---:|---:|---:|
+| A - Grayscale | 112 | 17.71 | 18.63 |
+| B - L*a*b* + PCA | 112 | 25.21 | 22.83 |
+| C - L*a*b* + PCA + Wiener 3x3 | 112 | 18.92 | 17.31 |
+
+Uji Wilcoxon berpasangan dua sisi (tanpa koreksi multipel):
+| Perbandingan | Selisih rata-rata (kiri - kanan, poin %) | Statistik W | p-value | p < 0.05 |
+|---|---:|---:|---:|:---:|
+| A - Grayscale vs B - L*a*b* + PCA | -7.502 | 1773.000 | 5.385e-05 | Ya |
+| A - Grayscale vs C - L*a*b* + PCA + Wiener 3x3 | -1.210 | 2759.500 | 0.2403 | Tidak |
+| B - L*a*b* + PCA vs C - L*a*b* + PCA + Wiener 3x3 | 6.292 | 2090.000 | 0.002742 | Ya |
+
+Perubahan rata-rata error C - A: +1.210 poin persentase (uji A vs C p=0.2403). Selisih negatif berarti error C lebih rendah.
+Rata-rata IoU - Skenario C: 27.09%
+Rata-rata Sobel_Mag_Mean: 45.1522
+Rata-rata GLCM_Contrast: 2.6506
